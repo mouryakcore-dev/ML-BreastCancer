@@ -65,7 +65,7 @@ This project implements a machine learning-based system to detect breast cancer 
 
 ---
 
-## 🧰 Technologies Used
+## 🧰 Tools Used
 
 - Python  
 - Scikit-learn  
